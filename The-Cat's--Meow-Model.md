@@ -49,7 +49,7 @@ Case 3: Audible & Response == Negative
 Result: our response was confirmed audible,
         but the human does not wish us to do this sound.
 Action: IF   : ( human actions == cat goals  ) : Retry meow.
-        IF   : ( human is misbehaving        ) : Save Modification and Continue.
+        IF   : ( human is misbehaving        ) : Continue.
         ELSE : Save Modification and Retry Meow.
 
 Case 4: Audible & Response == Positive
