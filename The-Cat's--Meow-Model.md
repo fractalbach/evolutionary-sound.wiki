@@ -23,10 +23,12 @@ DEFINE:           Base Meow    <-    sound reproducible by cat.
 DEFINE:           Aspect(s)    <-    location(s) in sound.
 DEFINE:           Modification <-    change in Base Meow.
 
-READ MEMORY:      Remember a Meow that worked last time.  If none, create something at random
+READ MEMORY:      Remember a Meow that worked last time.  
+                  If none, create something at random
 ACTION:           Randomly create an Aspect and Modification
 FUNCTION:         (Base Meow, Aspect, Modification) -> (New Meow)
-WRITE MEMORY:     Remember the modification.  We are now ready to begin testing New Meow.
+WRITE MEMORY:     Remember the modification.  
+                  ready to begin testing New Meow.
 
 > _______________________________
 >  BEGIN test human
@@ -35,25 +37,29 @@ WRITE MEMORY:     Remember the modification.  We are now ready to begin testing 
 ASK QUESTION:     How does the human respond to our modified meow?
 
 Case 1: Inaudible & Response == None
-Result: No response.  Either the human does not hear the sound, or has chosen to not respond.
+Result: Either human did not hear, or chose not to respond.
 Action: Retry meow, same base.
 
 Case 2: Audible & Response == None
-Result: Unclear response.  We know from observation that human heard meow, but chose not to respond.
-Action: Retry meow, same base.
+Result: Undefined result.  Observations confirms that human heard meow,
+        It is likely that the human chose not to respond.
+Action: Retry meow, same Base Meow.
 
 Case 3: Audible & Response == Negative
-Result: our response was confirmed audible, human does not wish us to do this sound.
-Action: IF   : ( current human and cat goals are aligned ) : Retry meow.
-        IF   : ( human is misbehaving and needs alert    ) : Save Modification and Continue.
+Result: our response was confirmed audible,
+        but the human does not wish us to do this sound.
+Action: IF   : ( human actions == cat goals  ) : Retry meow.
+        IF   : ( human is misbehaving        ) : Save Modification and Continue.
         ELSE : Save Modification and Retry Meow.
 
 Case 4: Audible & Response == Positive
-Result: Human satisfaction levels noticeably increase! Identified a highly useful sound pattern!
+Result: Human satisfaction levels noticeably increase! 
+        Identified a highly useful sound pattern!
 Action: Save Modification Pattern
         Detect further human responses.
-        IF   : ( human actions == cat goals ) : Save New Meow = Base Meow + Modification 
-                                              : Proceed to -> Head Rub Protocol.
+        IF   : ( human actions == cat goals ) 
+        THEN : Save New Meow = Base Meow + Modification 
+               Proceed to -> Head Rub Protocol.
 
 
 ~~~
