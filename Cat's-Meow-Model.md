@@ -1,7 +1,3 @@
-
-
-# The *Cat's Meow* Model
-
 We call to order feline meeting #`REDACTED`. Topic:🐈:📣:🍴.
 
 We are gathered here today to discuss the recent discoveries made by `REDACTED` upon the subject of feline-human interactions.  This study has proven successful in preliminary trials in the collection of edible resources, and has the potential for extended applications.  We are here to discuss these findings.
