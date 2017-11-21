@@ -1,4 +1,6 @@
-# [[Homepage|Home]]
+## Wiki Map
+
+* [[Homepage|Home]]
 
 
 ## Experiments:
