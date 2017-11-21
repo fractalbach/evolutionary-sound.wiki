@@ -21,8 +21,8 @@ The Tools will be designed to run in the web browser.
 
 |  |  Title  |  Description
 |-|-|-
-| 🚗 | Overview | Map out and Plan the Project
-| 🔲 | Audio API | Make use of the [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API).
+| ✅ | Overview | Map out and Plan the Project
+| 🚗 | Audio API | Make use of the [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API).
 | 🔲 | Functionality | Implement [[Cat's Meow Model]].
 | 🔲 | Interface | Create/Save Files, Convert filetypes, Sound Visualizations.
 | 🔲 | Draft 1 | Complete a Working Draft.
