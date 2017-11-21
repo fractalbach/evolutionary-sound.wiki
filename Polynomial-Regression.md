@@ -1,4 +1,6 @@
-# Polynomial Regression in *Evolutionary Sound*
+see: https://en.wikipedia.org/wiki/Polynomial_regression
+
+# usage in *Evolutionary Sound*
 
 
 Let: **A** = an array of positive integers, within the range of human hearing (they correspond to Hz)
