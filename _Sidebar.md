@@ -6,3 +6,4 @@
 ## Experiments:
 
 * [[Cat's Meow Model]]
+* [[Polynomial Regression]]
