@@ -14,5 +14,6 @@ such that:  **a** ∈ ℤ  and   **n** = (Number of Samples)
      **T**i = (Sample Rate) * i 
 
 
+<img src="https://user-images.githubusercontent.com/32124562/33075131-5abbec9a-ce7d-11e7-8532-45538c874ec9.PNG" width="500" />
 
-
+Example of waveform using polynomials
